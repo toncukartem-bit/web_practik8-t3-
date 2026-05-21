@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3 - Форма введення</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .form-box { background-color: #f4f4f4; padding: 20px; width: 300px; border: 1px solid #ccc; }
+        input[type="number"] { width: 100%; margin-bottom: 15px; padding: 5px; }
+        input[type="submit"] { padding: 8px 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h3>Введіть два числа</h3>
+        
+        <form action="index2.php" method="POST">
+            <label>Число c:</label><br>
+            <input type="number" name="c" required>
+            
+            <label>Число d:</label><br>
+            <input type="number" name="d" required>
+            
+            <input type="submit" value="Обчислити">
+        </form>
+    </div>
+
+</body>
+</html>
